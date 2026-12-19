@@ -1,0 +1,24 @@
+# Visual Studio / SSDT / SSIS build artifacts
+.vs/
+bin/
+obj/
+*.dtproj.user
+*.suo
+*.user
+*.ispac
+BuildLog.xml
+
+# Environment & secrets
+.env
+
+# Python / Streamlit
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & temporary files
+Thumbs.db
+.DS_Store
+*.zip
+*.log
