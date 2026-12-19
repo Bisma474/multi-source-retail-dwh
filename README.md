@@ -107,6 +107,15 @@ Run [sql/03_validation/data_quality_checks.sql](sql/03_validation/data_quality_c
 
 ---
 
+## Analytics Dashboard Preview
+
+![KPI Summary](docs/diagrams/dashboard_kpis.png)
+![Revenue by Category & Standardized Gender](docs/diagrams/dashboard_category_gender.png)
+![Monthly Sales Trend & Employee Sales by Country](docs/diagrams/dashboard_trends_employees.png)
+![Top 10 Products & Top 10 Customers](docs/diagrams/dashboard_top_tables.png)
+
+---
+
 ## Visual Documentation
 
 | Diagram | Preview |
